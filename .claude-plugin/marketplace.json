@@ -1,0 +1,17 @@
+{
+  "name": "interview-toolkit-marketplace",
+  "owner": { "name": "Nadya" },
+  "metadata": {
+    "description": "Claude plugin for company-agnostic, competency-based candidate assessment."
+  },
+  "plugins": [
+    {
+      "name": "interview-toolkit",
+      "source": "./plugins/interview-toolkit",
+      "description": "Company-agnostic candidate assessment: company profile, JD analysis with CBI/CARE questions, CV-to-JD match scoring, 1–4 CBI scorecard, timed interview script, interview evaluation, hiring-manager feedback and a Candidate FAQ.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "keywords": ["recruiting", "assessment", "CBI", "CARE", "interview", "scorecard", "CV screening"]
+    }
+  ]
+}
