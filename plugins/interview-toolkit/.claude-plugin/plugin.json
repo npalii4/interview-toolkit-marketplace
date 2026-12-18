@@ -1,0 +1,19 @@
+{
+  "name": "interview-toolkit",
+  "version": "1.0.0",
+  "description": "Company-agnostic, end-to-end candidate assessment: a company profile built per hiring company, JD analysis with CBI/CARE questions, CV-to-JD match scoring, a 1–4 CBI scorecard, a timed interview script, transcript-based interview evaluation, structured hiring-manager feedback, and a Candidate FAQ with answers to the questions candidates ask.",
+  "author": {
+    "name": "Nadya"
+  },
+  "keywords": [
+    "recruiting",
+    "assessment",
+    "CBI",
+    "CARE",
+    "interview",
+    "scorecard",
+    "CV screening",
+    "candidate FAQ"
+  ],
+  "displayName": "Interview toolkit"
+}
